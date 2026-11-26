@@ -7,4 +7,3 @@ src/Cracha.Api/App_Data/
 *.db
 *.db-shm
 *.db-wal
-.claude/
